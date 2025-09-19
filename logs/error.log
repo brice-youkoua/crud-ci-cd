@@ -1,0 +1,1 @@
+2025/09/19 14:05:24 [error] 22#22: *1 connect() failed (113: No route to host) while connecting to upstream, client: 172.24.0.1, server: localhost, request: "GET /api/users HTTP/1.1", upstream: "http://172.24.0.3:3000/api/users", host: "localhost"
